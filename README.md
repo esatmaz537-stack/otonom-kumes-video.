@@ -1,1 +1,1 @@
-# otonom-kumes-video.
+# otonom-kumes-video
